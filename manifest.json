@@ -18,19 +18,64 @@
       "bytes": 2360
     },
     {
+      "path": "I18N.json",
+      "sha256": "c0a62597ca52591a1de0a8d812922f2198b043e12fd152193a8d71a47ea81246",
+      "bytes": 6773
+    },
+    {
       "path": "INSTALL.md",
       "sha256": "1ab1601067d3e7d1053451714d602fa8c97df0a1c13bc0b5232b710ade2f76ea",
       "bytes": 4958
     },
     {
       "path": "PUBLISHING.md",
-      "sha256": "11ddde81d82d8f2dc9749ee4e423bb6570674d2aecfc8c608bf9e18855dfd694",
+      "sha256": "7bcf916dffc0d9fbf85ae7cf2c5e587f8b58aa7964526c3712710749bea8be92",
       "bytes": 4544
     },
     {
+      "path": "README.de.md",
+      "sha256": "51aca13c7439660b39e57b79627cd717c215a10c33f90651ddb6633f225b6f85",
+      "bytes": 3149
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "1d0d919105632fb47c959423993df68a8fc5d200a32d4aa7e3837ea03590ba29",
+      "bytes": 3206
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "44967e00abce4905233275c612c16b74aca413d7edd638284ecad7bd45365f1a",
+      "bytes": 3118
+    },
+    {
+      "path": "README.fr.md",
+      "sha256": "ef7af240d7fadda2dd51c60c01c8ec4b8f022c9bbb9394a27e1fd790dfce01f7",
+      "bytes": 3227
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "dc6480cbf5f05ab818eb3518268f30f15d893f522706436f9836ad0bedc27efb",
+      "bytes": 3198
+    },
+    {
+      "path": "README.ko.md",
+      "sha256": "fab3d00928658f42c888921a0b10cd779771a6c6e7ec41974aa9242414ff669a",
+      "bytes": 3229
+    },
+    {
       "path": "README.md",
-      "sha256": "ee32bc6f4449af5bc98960944beed8786c448d2942312d113bb78ee63b54cd8c",
-      "bytes": 5795
+      "sha256": "758e1787dd2aadb81b5d55a25e059d6233030b394eeea28f071ce4daffaf953f",
+      "bytes": 7366
+    },
+    {
+      "path": "README.pt.md",
+      "sha256": "facc9f0ba6c6ac0a1bfc9fa54d69d0171a737cbb0c9053518ee13856cae18522",
+      "bytes": 3110
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "e1dad49df0e11bb3ae787a451db698a8e646a9f7ec7a0e5cc45f11f3dbde0dec",
+      "bytes": 2637
     },
     {
       "path": "docs/.nojekyll",
@@ -89,8 +134,48 @@
     },
     {
       "path": "docs/downloads/seller-image-brief-free/SKILL.md",
-      "sha256": "53b6b67b001262680efade6f5b1398b812157423d25816fa0ecd28871449f7fc",
-      "bytes": 4778
+      "sha256": "20f40f888e1705adb73d091f8a5e6d360575af8b17dc6a175a7c72366d1a519e",
+      "bytes": 5847
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/de.md",
+      "sha256": "6585668de6472ab2bca3dbc8f0a51fbbfa2a1ca9c6047faffcf1322802a78a0e",
+      "bytes": 2993
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/en.md",
+      "sha256": "4552be273d8ab2e17ef576874aef27ec087f6ada01749b0bb9517160d823e98c",
+      "bytes": 3122
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/es.md",
+      "sha256": "18e7745b89de4ebf5407dba26773dedb6caa269a1fada11ccd4423fc164c0639",
+      "bytes": 2990
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/fr.md",
+      "sha256": "3c20ca1af902acb75ebf2a58e359512a1eee18a6c3db000a875e5341fdd16095",
+      "bytes": 3097
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/ja.md",
+      "sha256": "04915809b379764936d59033e8aebd963845d49ee1f4f5476f60eefd88f1ea97",
+      "bytes": 3008
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/ko.md",
+      "sha256": "0ed42e8584a3322342b9da0c97d9284739ff21af2ac6f1f95195bc3ec1bad858",
+      "bytes": 3054
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/pt.md",
+      "sha256": "5a29c313f47e8127d8cf0ece284fcb0589e01a1e06f0336d6895bb4157a8ca66",
+      "bytes": 2989
+    },
+    {
+      "path": "docs/downloads/seller-image-brief-free/references/i18n/zh-CN.md",
+      "sha256": "0ff6093eb6e3c69776f9c44ebeb1f444f4ffe0208b3b4779c0a610a48d01300b",
+      "bytes": 2447
     },
     {
       "path": "docs/downloads/seller-image-brief-free/references/upgrade.md",
@@ -144,8 +229,8 @@
     },
     {
       "path": "docs/first-use/index.html",
-      "sha256": "a3bb319ceeec832a118824aef407076597bfec39b18197afeaf5d9715262c8fd",
-      "bytes": 4920
+      "sha256": "ab934a8de560f0d36d9cec0c0fb1fbc203bb81799e8361dd1ce78e271ffed320",
+      "bytes": 5060
     },
     {
       "path": "docs/free-license.md",
@@ -174,8 +259,48 @@
     },
     {
       "path": "skills/seller-image-brief-free/SKILL.md",
-      "sha256": "53b6b67b001262680efade6f5b1398b812157423d25816fa0ecd28871449f7fc",
-      "bytes": 4778
+      "sha256": "20f40f888e1705adb73d091f8a5e6d360575af8b17dc6a175a7c72366d1a519e",
+      "bytes": 5847
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/de.md",
+      "sha256": "6585668de6472ab2bca3dbc8f0a51fbbfa2a1ca9c6047faffcf1322802a78a0e",
+      "bytes": 2993
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/en.md",
+      "sha256": "4552be273d8ab2e17ef576874aef27ec087f6ada01749b0bb9517160d823e98c",
+      "bytes": 3122
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/es.md",
+      "sha256": "18e7745b89de4ebf5407dba26773dedb6caa269a1fada11ccd4423fc164c0639",
+      "bytes": 2990
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/fr.md",
+      "sha256": "3c20ca1af902acb75ebf2a58e359512a1eee18a6c3db000a875e5341fdd16095",
+      "bytes": 3097
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/ja.md",
+      "sha256": "04915809b379764936d59033e8aebd963845d49ee1f4f5476f60eefd88f1ea97",
+      "bytes": 3008
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/ko.md",
+      "sha256": "0ed42e8584a3322342b9da0c97d9284739ff21af2ac6f1f95195bc3ec1bad858",
+      "bytes": 3054
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/pt.md",
+      "sha256": "5a29c313f47e8127d8cf0ece284fcb0589e01a1e06f0336d6895bb4157a8ca66",
+      "bytes": 2989
+    },
+    {
+      "path": "skills/seller-image-brief-free/references/i18n/zh-CN.md",
+      "sha256": "0ff6093eb6e3c69776f9c44ebeb1f444f4ffe0208b3b4779c0a610a48d01300b",
+      "bytes": 2447
     },
     {
       "path": "skills/seller-image-brief-free/references/upgrade.md",

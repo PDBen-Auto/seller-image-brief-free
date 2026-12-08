@@ -4,7 +4,7 @@
 
 ## 目录与配置
 
-仓库严格保留36文件白名单：README、安装／许可、公开说明、Free两运行文件及docs必需资产。没有Pro源码、过程结果、凭据、内部台账或工作流文件。manifest列34份payload文件，另两份为manifest与其SHA侧车；两份Free及站点镜像原字节不变。 安装便利包docs/downloads/seller-image-brief-free-install.zip只含原字节的两份运行文件和FREE-LICENSE.md；不含Pro或安装脚本。
+仓库严格保留61文件白名单：README、安装／许可、公开说明、Free两运行文件及docs必需资产。没有Pro源码、过程结果、凭据、内部台账或工作流文件。manifest列59份payload文件，另两份为manifest与其SHA侧车；两份Free及站点镜像原字节不变。 安装便利包docs/downloads/seller-image-brief-free-install.zip只含原字节的两份运行文件和FREE-LICENSE.md；不含Pro或安装脚本。
 
 GitHub Pages使用main分支的/docs作为发布源，docs/index.html为入口；所需图片、说明、案例、site-config.js和downloads都在docs目录内，不依赖同级skills，不需Node构建或自建服务器。docs/.nojekyll保留。实际构建与匿名HTTP状态必须分别读回；配置来源不等于部署成功，部署不保证索引收录或托管方批准。
 
