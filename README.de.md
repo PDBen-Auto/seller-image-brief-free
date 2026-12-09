@@ -1,5 +1,20 @@
 # Verkaufsbild-Briefing Free
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `seller-image-brief-free`
+
+Für Verkäufer mit Fotoauftrag: Bis zu drei FABE-Karten verbinden Käuferfragen, Belege, Aufnahmen und Abnahme statt allgemeiner Bildprompts.
+
+**Fallergebnis und Grenzen.** Synthetischer Heckklappentisch mit KI-Konzept: Käuferfragen → bis zu drei Bildbriefings; kein Passform- oder Fotobeleg. Vollständiger Onlinefall nur Chinesisch; Englisch fehlt noch.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [Fall auf Chinesisch](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Die ausdrücklich gewünschte Ausgabesprache verwenden, sonst der Sprache der Anfrage folgen. Befehle, Skill-IDs, JSON-Schlüssel, Enumerationswerte, Einheiten und Originalzitate unverändert lassen. Übersetzungen kennzeichnen. Land, Währung und Rechtsordnung nicht aus der Sprache ableiten. Relevante Detailreferenzen lesen und sämtliche bestehenden Prüfungen und Berechtigungsgrenzen einhalten.

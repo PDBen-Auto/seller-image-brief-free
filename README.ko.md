@@ -1,5 +1,20 @@
 # 판매자 이미지 기획 Free
 
+<!-- product-guide:20261209:start -->
+
+## 워크플로 선택 기준
+
+### `seller-image-brief-free`
+
+촬영을 의뢰하는 판매자를 위해 일반 이미지 프롬프트에 최대 3개 FABE 카드로 고객 질문, 증거, 촬영, 승인 기준을 연결합니다.
+
+**사례 결과와 제한.** 테일게이트 테이블 합성 가이드와 AI 개념: 고객 질문→최대 3개 이미지 요구서. 실제 장착·실사 증거 없음. 전체 사례는 중국어이며 독립 영어판은 없습니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [중국어 사례](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 사용자가 명시한 출력 언어를 따르고, 지정이 없으면 요청 언어를 따릅니다. 명령, 스킬 ID, JSON 키, 열거값, 단위와 원문 인용은 유지합니다. 번역과 원문을 구분하고 언어로 국가, 통화, 관할을 추정하지 않습니다. 전체 명세의 관련 자료를 읽고 기존 검증과 권한 조건을 적용합니다.

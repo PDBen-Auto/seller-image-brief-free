@@ -1,5 +1,20 @@
 # Brief de imagens de vendedor Free
 
+<!-- product-guide:20261209:start -->
+
+## Quando escolher este fluxo
+
+### `seller-image-brief-free`
+
+Para vendedores que encomendam fotos: até três fichas FABE conectam dúvidas, provas, tomadas e aceitação, além de prompts genéricos.
+
+**Resultado e limites do caso.** Mesa de porta traseira sintética e conceito IA: dúvidas → até três briefs; sem prova de ajuste ou fotos reais. Caso completo em chinês; versão inglesa independente indisponível.
+
+[Entrada oficial do Skill](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [Caso em chinês](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Use o idioma explicitamente solicitado; caso contrário, siga o idioma do pedido. Preserve comandos, identificadores, chaves JSON, valores enumerados, unidades e citações originais. Distinga traduções e originais. Não deduza país, moeda ou jurisdição pelo idioma. Leia as referências detalhadas relevantes e mantenha todas as verificações e autorizações existentes.

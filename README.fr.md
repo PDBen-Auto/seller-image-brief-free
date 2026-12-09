@@ -1,5 +1,20 @@
 # Brief d’images vendeur Free
 
+<!-- product-guide:20261209:start -->
+
+## Choisir ce workflow
+
+### `seller-image-brief-free`
+
+Pour les vendeurs préparant des photos : jusqu’à trois fiches FABE relient questions, preuves, prises de vue et validation.
+
+**Résultat du cas et limites.** Table de hayon fictive et concept IA : questions → trois briefs maximum ; aucune preuve d’ajustement ou photo réelle. Cas complet en chinois ; anglais autonome indisponible.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [Cas en chinois](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Utiliser la langue explicitement demandée, sinon celle de la demande. Conserver les commandes, identifiants de Skill, clés JSON, valeurs d’énumération, unités et citations originales. Distinguer traduction et original. Ne déduire ni pays, ni devise, ni juridiction de la langue. Lire les références détaillées utiles et maintenir tous les contrôles et autorisations existants.

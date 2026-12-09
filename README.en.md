@@ -1,5 +1,20 @@
 # Seller image brief — Free
 
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `seller-image-brief-free`
+
+For sellers briefing photographers: plan up to three FABE cards connecting buyer questions, proof, shots and acceptance, beyond generic image prompts.
+
+**Worked result and limits.** Synthetic tailgate-table guide with an AI concept: buyer questions → up to three image briefs; no real fitment or photographed-product proof. The full rendered case is Chinese; a standalone English case is not yet available.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [Chinese case](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Use the user's explicitly requested output language; otherwise follow the request language. Keep commands, skill IDs, JSON keys, enum values, units and source quotations unchanged. Separate translations from originals. Never infer country, currency or jurisdiction from language. Read the relevant detailed references in the complete specification and retain all existing validation and authorization gates.

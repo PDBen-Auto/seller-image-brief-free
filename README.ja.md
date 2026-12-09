@@ -1,5 +1,20 @@
 # 販売画像企画 Free
 
+<!-- product-guide:20261209:start -->
+
+## このワークフローを選ぶ理由
+
+### `seller-image-brief-free`
+
+撮影依頼をする販売者向け。画像プロンプトに加え、最大3枚の FABE カードで購入者の疑問、根拠、撮影、合格条件を結びます。
+
+**事例の結果と制約.** テールゲートテーブルの合成ガイドと AI 案：購入者の疑問→最大3枚の撮影要件。適合・実写の証明なし。完全な事例は中国語で、英語版は未提供です。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [中国語の事例](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ユーザーが明示した言語で出力し、指定がなければ依頼文の言語に従います。コマンド、スキル ID、JSON キー、列挙値、単位、引用原文は保持します。翻訳と原文を分け、言語から国・通貨・法域を推定しません。詳細仕様の該当資料を読み、既存の検証と権限確認を適用します。

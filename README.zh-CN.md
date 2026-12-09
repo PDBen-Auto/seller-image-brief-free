@@ -1,5 +1,20 @@
 # 卖家图片策划 Free
 
+<!-- product-guide:20261209:start -->
+
+## 如何选择此工作流
+
+### `seller-image-brief-free`
+
+面向向摄影师提需求的卖家：比通用出图提示词多用最多三张 FABE 任务卡连接买家问题、证据、镜头与验收。
+
+**案例结果及限制.** 尾门桌合成指南及 AI 概念：买家问题→最多三张图片需求；无真实适配或实拍证明。完整在线案例为中文，独立英文案例尚缺。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/seller-image-brief-free/blob/main/docs/downloads/seller-image-brief-free/SKILL.md) · [中文案例](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 按用户明确指定的语言输出，否则跟随请求语言。保留命令、技能 ID、JSON 键、枚举值、单位和来源原文；翻译与原文分开，不通过语言推定国家、币种或司法辖区。先读取完整规范中与任务相关的详细引用，执行原有校验和授权要求。
