@@ -1,0 +1,65 @@
+name: Free 首用反馈
+description: 提交一项已去敏的首次使用结果，帮助核对 Free 是否真的可运行。
+title: "[Free 首用] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢实际运行。请只提交有权公开、已经去敏的内容；不要填写密码、密钥、顾客身份、客户隐私、商业秘密或完整未公开商品资料。下载、克隆和作者自测不等于首次使用。
+  - type: dropdown
+    id: task_type
+    attributes:
+      label: 这次属于哪种任务
+      options:
+        - 合成练习任务
+        - 真实商品任务（已去敏）
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: chosen_cards
+    attributes:
+      label: 哪张策划卡最有用（成功时填写）
+      description: 成功运行时写卡片编号和原因；若“运行到了哪一步”选择“未识别或安装失败”且没有产出，请准确填写“不适用（安装失败，无产出）”。
+      placeholder: 成功：第2张，因为明确了拍摄动作；失败无产出：不适用（安装失败，无产出）
+    validations:
+      required: false
+  - type: textarea
+    id: sanitized_output
+    attributes:
+      label: 一项可公开的去敏产出（成功时填写）
+      description: 成功运行时贴一小段实际结果；若“运行到了哪一步”选择“未识别或安装失败”且没有产出，请准确填写“不适用（安装失败，无产出）”。不要粘贴完整客户资料。
+      placeholder: 成功：去敏后的实际输出片段；失败无产出：不适用（安装失败，无产出）
+      render: text
+    validations:
+      required: false
+  - type: dropdown
+    id: run_stage
+    attributes:
+      label: 运行到了哪一步
+      options:
+        - 宿主自动识别并运行成功
+        - 手动加载后运行成功
+        - 未识别或安装失败
+        - 运行结果不完整
+        - 其他情况
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 遇到的问题或下一步
+      description: 只需描述实际碰到的阻碍；没有问题时写“无”。安装失败且没有产出时，请写明失败阶段和阻碍。
+      placeholder: 实际报错、缺失字段、最费时间的步骤等；安装失败无产出请说明失败阶段和阻碍
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 公开与隐私确认
+      options:
+        - label: 我已确认以上内容已经去敏，不含密码、密钥、顾客身份、客户隐私或商业秘密。
+          required: true
+        - label: 我知道提交后内容会在公开 Issue 中显示。
+          required: true
