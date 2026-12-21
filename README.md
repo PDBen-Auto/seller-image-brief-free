@@ -78,3 +78,16 @@ Pro附完整安装／使用说明；购买后7天协助安装和首次运行，�
 欢迎最小脱敏报错或使用建议：宿主／系统、文件SHA、失败阶段、输入概要、预期与实际及已试动作。不要提交密码、密钥或顾客资料。反馈入口为[本仓库Issues](https://github.com/PDBen-Auto/seller-image-brief-free/issues)；请只提交最小脱敏信息，不建立收集表或遥测。
 
 仓库／Free说明页的发布与核验边界见[PUBLISHING.md](PUBLISHING.md)。项目文档页只用于免费说明、案例和安装下载，购买及支付入口保持关闭。访问、下载、首次运行、购买及退款均无本仓库的真实统计，不展示虚构用户、收入或转化。
+
+
+## Product fit
+
+**Target users**  E-commerce sellers briefing photographers and content teams.
+
+**Why choose this workflow**  Choose this when buyer questions, proof, shots and acceptance criteria need one FABE brief.
+
+**Inputs**  Product facts, buyer questions and image constraints. Outputs up to three FABE plans, copy directions and shot lists.
+
+**Case**  [Open the verified public case](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+
+**Boundaries**  Plans, not photos. Free custom license terms apply, and the package is not presented as open source.
