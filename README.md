@@ -88,6 +88,6 @@ Pro附完整安装／使用说明；购买后7天协助安装和首次运行，�
 
 **Inputs**  Product facts, buyer questions and image constraints. Outputs up to three FABE plans, copy directions and shot lists.
 
-**Case**  [Open the verified public case](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
+**First-use guide**  [Open the public first-use guide](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html)
 
 **Boundaries**  Plans, not photos. Free custom license terms apply, and the package is not presented as open source.
