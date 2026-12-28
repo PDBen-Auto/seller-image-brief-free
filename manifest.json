@@ -1,7 +1,7 @@
 {
   "package": "seller-image-brief-free",
-  "candidate": "first-use-feedback-template-20261218-reconcile-r1",
-  "stage": "local-reconcile-candidate",
+  "candidate": "first-use-example-preview-20261228-r2",
+  "stage": "local-candidate-pending-independent-review-r2",
   "websiteEntry": "docs/index.html",
   "freeRuntimeFiles": [
     "skills/seller-image-brief-free/SKILL.md",
@@ -234,8 +234,8 @@
     },
     {
       "path": "docs/first-use/index.html",
-      "sha256": "fe9cf35e526191058a27ba958556029c0788bf16585c6bf79a770dfe940dbe4a",
-      "bytes": 5374
+      "sha256": "7a5f8547423de1e3d39bdf5540e3d64639eef5ae677e3a5d3428c6ad9d77cc06",
+      "bytes": 7718
     },
     {
       "path": "docs/free-license.md",
@@ -314,5 +314,5 @@
     }
   ],
   "hashPolicy": "This manifest enumerates all public payload files. manifest.json and manifest.sha256 are the only excluded controls; sidecar hashes manifest.json.",
-  "publication": "Reconciled against the current remote main tree. The first-use guide CTA now points to the de-identified GitHub Issue Form; successful runs may share a selected card and one de-identified output, while an unrecognized or failed installation with no output may use the explicit not-applicable text and describe the blocker. Existing remote README, multilingual files, licensing, Free runtime, ZIP, Pro boundary and unrelated payload bytes are retained. No test issue, payment or telemetry endpoint is added."
+  "publication": "Adds a visible historical author self-test excerpt to the first-use guide so readers can see the shape of the three planning cards before running Free. The excerpt is from 2026-11-06 older Free using a separate US-market, 4:5, four-simulated-question teaching input; it is explicitly not the current page exercise, not a current-version outcome guarantee, not a customer case, real product test, or external first use. Existing installation instructions, feedback route, licensing, Free runtime files, ZIP, Pro boundary, and telemetry boundary are unchanged. No external use or revenue is claimed."
 }
